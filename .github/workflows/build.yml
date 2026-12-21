@@ -84,6 +84,8 @@ jobs:
           python3 - <<'PY'
           import hashlib, os, re
           from pathlib import Path
+          pv = "$" + "{pkgver}"
+          pn = "$" + "{_pkgname}"
           p = Path("PKGBUILD")
           t = p.read_text(encoding="utf-8")
           t = re.sub(r"^pkgver=.*$", f"pkgver={os.environ['VERSION']}", t, count=1, flags=re.M)
@@ -92,7 +94,7 @@ jobs:
           i_sha = hashlib.sha256(Path("antigravity.png").read_bytes()).hexdigest()
           src = (
               "source=(\n"
-              f'  "Antigravity-${{pkgver}}-x86_64.tar.gz::{os.environ["URL"]}"\n'
+              f'  "Antigravity-{pv}-x86_64.tar.gz::{os.environ["URL"]}"\n'
               "  'antigravity.desktop'\n"
               "  'antigravity.png'\n"
               ")"
