@@ -38,9 +38,9 @@ source=(
   'antigravity.png'
 )
 sha256sums=(
-  'SKIP'
-  'SKIP'
-  'SKIP'
+  '3d676365baf5620584ddd81e14f25b62d6886f8dd75305ec06d2827cbf8987b2'
+  '0487541fc5345847f1967842f7e7ff57c91ce70293f17c81495d0bf3476e35a8'
+  'b27f0e4a6f14f491ba31bb24533a1f43c677362b12a0744a53fdd09d7c785317'
 )
 
 package() {
