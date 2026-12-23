@@ -1,6 +1,6 @@
 # Maintainer: adttsonaisse <adttsonaisse@users.noreply.github.com>
 pkgname=antigravity
-pkgver=2.42.0
+pkgver=2.43.0
 pkgrel=1
 pkgdesc='Google Antigravity 2.0 multi-agent orchestration platform'
 arch=('x86_64')
@@ -33,12 +33,12 @@ depends=(
 )
 options=('!strip' '!debug')
 source=(
-  "Antigravity-${pkgver}-x86_64.tar.gz::https://storage.googleapis.com/antigravity-public/antigravity-hub/2.42.0-6194469217894400/linux-x64/Antigravity.tar.gz"
+  "Antigravity-${pkgver}-x86_64.tar.gz::https://storage.googleapis.com/antigravity-public/antigravity-hub/2.43.0-5263520628080640/linux-x64/Antigravity.tar.gz"
   'antigravity.desktop'
   'antigravity.png'
 )
 sha256sums=(
-  '3d676365baf5620584ddd81e14f25b62d6886f8dd75305ec06d2827cbf8987b2'
+  '33bbb3033bc1eb97157d122200b7a6bfdf0b5fc50e0e55c5a3eca4b197f3b1f6'
   '0487541fc5345847f1967842f7e7ff57c91ce70293f17c81495d0bf3476e35a8'
   'b27f0e4a6f14f491ba31bb24533a1f43c677362b12a0744a53fdd09d7c785317'
 )
